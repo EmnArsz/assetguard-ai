@@ -51,6 +51,16 @@ On the included synthetic dataset (**216** CAPEX/OPEX line items totaling **$19,
 
 ---
 
+## Dashboard Preview
+
+### CAPEX/OPEX Deterministic Audit
+![CAPEX/OPEX Audit Dashboard](docs/images/audit_dashboard.png)
+
+### Page-Level Cited Technical RAG
+![Technical RAG with Page-Level Citations](docs/images/rag_citations.png)
+
+---
+
 ## Tech Stack
 
 * **Data & Reconciliation:** Python 3.11+, DuckDB, Pandas, Pydantic v2, OpenPyXL
@@ -69,6 +79,8 @@ assetguard-ai/
 │   └── config.toml                # Neutral light theme configuration
 ├── app/
 │   └── streamlit_app.py           # Decoupled Streamlit audit & RAG dashboard
+├── scripts/
+│   └── generate_synthetic_data.py # Synthetic ERP, CAPEX/OPEX & PDF generator
 ├── src/assetguard/
 │   ├── ingestion/                 # Excel ingestion & Pydantic validation
 │   ├── reconciliation/            # Deterministic DuckDB SQL audit engine
@@ -139,4 +151,4 @@ streamlit run app/streamlit_app.py
 pytest -v
 ruff check .
 ```
-[![CI](https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml/badge.svg)]([https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml](https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml))
+[![CI](https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml)
