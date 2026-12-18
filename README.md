@@ -139,3 +139,4 @@ streamlit run app/streamlit_app.py
 pytest -v
 ruff check .
 ```
+[![CI](https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml/badge.svg)]([https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml](https://github.com/EmnArsz/assetguard-ai/actions/workflows/ci.yml))
